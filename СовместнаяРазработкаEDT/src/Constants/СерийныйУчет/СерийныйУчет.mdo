@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60e094ea-3347-47e8-8845-ccf91740d4d5">
+  <producedTypes>
+    <managerType typeId="07f3354a-5cd6-48b9-8376-3d073c6b5f05" valueTypeId="a0795438-6f15-4cdb-9ede-d7239cf94a52"/>
+    <valueManagerType typeId="4be5545b-3c94-4dea-9986-6f8e84e04ee2" valueTypeId="72abeb2b-494d-479a-84c9-8a58485220e3"/>
+    <valueKeyType typeId="3372db1b-13da-439d-a3cb-53981a98e37d" valueTypeId="cd26a245-b76d-4fac-b114-072c79cae68c"/>
+  </producedTypes>
+  <name>СерийныйУчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Серийный учет</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

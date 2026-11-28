@@ -42,5 +42,6 @@
     <languageCode>ru</languageCode>
   </languages>
   <commonModules>CommonModule.ОбщегоНазначенияГлобальный</commonModules>
+  <constants>Constant.СерийныйУчет</constants>
   <catalogs>Catalog.Номенклатура</catalogs>
 </mdclass:Configuration>
