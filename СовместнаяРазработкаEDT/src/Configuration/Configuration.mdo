@@ -42,4 +42,5 @@
     <languageCode>ru</languageCode>
   </languages>
   <commonModules>CommonModule.ОбщегоНазначенияГлобальный</commonModules>
+  <catalogs>Catalog.Номенклатура</catalogs>
 </mdclass:Configuration>

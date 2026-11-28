@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f7699830-952a-41de-b38e-9c2ced95077f">
+  <producedTypes>
+    <objectType typeId="2a3656b7-d3e5-4fc1-a5b8-4d52564ac784" valueTypeId="c09c989b-4488-42cc-a97a-dd9883aeb749"/>
+    <refType typeId="e81a88e9-cffe-44b9-b001-0c25c9f02d7c" valueTypeId="7f043bd4-4aa1-4930-9456-95e023c3034b"/>
+    <selectionType typeId="6f7d3824-066b-46bf-83cc-9079de8097c5" valueTypeId="4fb95f08-10a5-4679-83f1-f07d48eb22d8"/>
+    <listType typeId="b39f2657-edca-4a1f-8dd6-1722b1168a80" valueTypeId="068d582a-d2e8-47d2-9b6d-bc3fe987c1a3"/>
+    <managerType typeId="7331cf3f-63ac-40ad-bc56-1b0a4f19612b" valueTypeId="b44c1f88-8946-44bd-b818-a255f2fd57cb"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="a9fde412-8899-44d7-b1ff-6ad4cf52b908">
+    <name>СерийныйУчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Серийный учет</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
